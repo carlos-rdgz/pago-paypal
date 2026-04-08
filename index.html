@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pasarela de Pago PayPal</title>
-<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://www.paypal.com https://www.paypalobjects.com https://cdn.paypal.com https://assets.paypal.com 'unsafe-eval'; frame-src https://www.paypal.com https://www.paypalobjects.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src https://fonts.gstatic.com https://fonts.googleapis.com; connect-src 'self' https://www.paypal.com https://www.paypalobjects.com https://api-m.sandbox.paypal.com https://api.paypal.com; img-src 'self' https://www.paypalobjects.com data:;">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.paypal.com https://www.paypalobjects.com https://assets.paypal.com 'unsafe-eval'; frame-src https://www.paypal.com https://www.paypalobjects.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://www.paypal.com https://www.paypalobjects.com https://api-m.sandbox.paypal.com https://api.paypal.com; img-src * data:;">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         * {
@@ -131,7 +131,7 @@
     </div>
     <div id="paypal-debug" class="paypal-debug" style="display: none;"></div>
 
-    <script src="https://cdn.paypal.com/sdk/card-fields/1.0.0/js/card-fields.min.js" data-client-id="AZ76UO7W1fyfHbw4LQaVt5eLReml3BybkoOTLYQGL6meu-4tmBwOU-tsVA3BQhNFVcyfL7FRGAyuCR3G" data-components="card-fields"></script>
+<script src="https://www.paypal.com/sdk/js?client-id=AZ76UO7W1fyfHbw4LQaVt5eLReml3BybkoOTLYQGL6meu-4tmBwOU-tsVA3BQhNFVcyfL7FRGAyuCR3G&components=card-fields&intent=capture"></script>
     <script>
         let cardFields;
 
